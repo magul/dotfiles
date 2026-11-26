@@ -37,6 +37,9 @@ base:
     - vm-curator
     - configuration.vm-curator
 {% endif %}
+  'G@os:Ubuntu and ( G@osarch:amd64 or G@osarch:arm64 )':
+    - match: compound
+    - rex
   'os:MacOS':
     - match: grain
     - configuration.shell-aliases
