@@ -24,6 +24,8 @@ codex-profile:
     - serializer: toml
     - merge_if_exists: true
     - dataset:
+        # Let the auto-review agent, not the user, approve sandbox escalations.
+        approvals_reviewer: auto_review
         # herdr's integration enables hooks in config.toml; repeat it here in
         # case the profile is read without the base config.
         features:
